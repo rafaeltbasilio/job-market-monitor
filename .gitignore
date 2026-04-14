@@ -1,0 +1,13 @@
+# Credenciais e tokens — NUNCA subir
+credentials.json
+token_*.json
+*.env
+.env
+
+# Cookies e sessões
+camoufox_sessao/
+
+# Cache e dados locais
+vagas_vistas.json
+__pycache__/
+*.pyc
